@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}} - {{siteTitle}}</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="/" class="logo">
+                    <img src="/blogicon.png" alt="{{siteTitle}}" class="logo-icon">
+                    <span>{{siteTitle}}</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/blog.html">Blog</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main class="main">
+        <div class="container">
+            <div class="blog-layout">
+                <div class="blog-content">
+                    <h1>{{title}}</h1>
+                    <div class="posts-list">
+                        {{content}}
+                    </div>
+                </div>
+                <aside class="sidebar">
+                    <div class="sidebar-section">
+                        <h3>카테고리</h3>
+                        <ul class="category-list">
+                            <!-- 카테고리 목록은 JavaScript로 동적 생성 -->
+                        </ul>
+                    </div>
+                    <div class="sidebar-section">
+                        <h3>태그</h3>
+                        <div class="tags-cloud">
+                            <!-- 태그 클라우드는 JavaScript로 동적 생성 -->
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 {{siteTitle}}. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
